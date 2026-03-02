@@ -1,0 +1,3 @@
+How many Fibonacci numbers would you like (between 1 and 32)? 10
+Fibonacci sequence:
+1 1 2 3 5 8 13 21 34 55 
